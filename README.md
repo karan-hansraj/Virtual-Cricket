@@ -53,24 +53,31 @@ If you use MSVC (cl), `bits/stdc++.h` is not available. Prefer MinGW-w64, or rep
 ### Screenshots
 
 Welcome screen:
+
 ![Welcome](./welcome_page.png)
 
 Player pool:
+
 ![All Players](./all_players.png)
 
 Team selection:
+
 ![Create Teams](./create_teams.png)
 
 Toss:
+
 ![Toss](./toss.png)
 
 Bowler selection:
+
 ![Bowler Selection](./bowler%20selection.png)
 
 Innings start:
+
 ![Innings Start](./innings_start.png)
 
 Final result:
+
 ![Final Result](./final%20result.png)
 
 ### Repository Layout
@@ -86,6 +93,4 @@ Final result:
 - Randomness uses `srand(time(NULL))`; outcomes vary each run.
 - Scoring excludes 5; possible per-ball runs are 1, 2, 3, 4, or 6 (and 0 for OUT).
 
-### License
 
-No license specified. Add one if you intend to share or distribute.
